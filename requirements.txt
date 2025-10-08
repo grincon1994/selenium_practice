@@ -7,13 +7,13 @@ Login Automation (done)
     Test what happens with invalid credentials.
 
 
-Product Browsing & Cart (in progress)
+Product Browsing & Cart (done)
 
     Navigate through product listings. (done)
 
-    Add multiple products to the cart.
+    Add multiple products to the cart. (done)
 
-    Validate that the cart count updates correctly.
+    Validate that the cart count updates correctly. (done)
 
 
 
@@ -23,7 +23,7 @@ Checkout Flow
 
     Fill in customer information (name, address, etc.).
 
-    Validate that required fields can’t be skipped.
+    Validate that required fields cant be skipped.
 
 
 
@@ -49,6 +49,6 @@ Negative Tests
 
 Reporting
 
-    Save test results (e.g., pass/fail logs) to a CSV or Excel file.
+    Save test results (e.g., pass or fail logs) to a CSV or Excel file.
 
     Optionally: generate a simple HTML report.
