@@ -1,0 +1,54 @@
+Requirements
+
+Login Automation (done)
+
+    Open the site and log in with valid credentials.
+
+    Test what happens with invalid credentials.
+
+
+Product Browsing & Cart (in progress)
+
+    Navigate through product listings. (done)
+
+    Add multiple products to the cart.
+
+    Validate that the cart count updates correctly.
+
+
+
+Checkout Flow
+
+    Open the cart and proceed to checkout.
+
+    Fill in customer information (name, address, etc.).
+
+    Validate that required fields can’t be skipped.
+
+
+
+Order Completion
+
+    Submit the order.
+
+    Verify that a confirmation page appears.
+
+    Capture and log the order confirmation number.
+
+
+
+Negative Tests
+
+    Try to checkout with an empty cart.
+
+    Try to skip required fields.
+
+    Validate error messages.
+
+
+
+Reporting
+
+    Save test results (e.g., pass/fail logs) to a CSV or Excel file.
+
+    Optionally: generate a simple HTML report.

@@ -1,0 +1,5 @@
+[
+  "tests/test_main.py::test_login_failure",
+  "tests/test_main.py::test_login_success",
+  "tests/test_product_list.py::test_product_list_display"
+]
