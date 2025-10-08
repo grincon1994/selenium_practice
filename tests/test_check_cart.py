@@ -17,9 +17,10 @@ def test_browse_and_add_products(driver):
        add_to_cart_button.click()
        product_list.append(item_name)
     
-    try:
-        cart_badge = WebDriverWait(driver, 10).until(EC.visibility_of_element_located((By.CLASS_NAME, "shopping_cart_badge"))).text
-        assert cart_badge.is_displayed()
-        assert cart_badge == str(len(product_list))
-    except Exception as e:
-        print(e)
+    
+    cart_badge = WebDriverWait(driver, 10).until(EC.visibility_of_element_located((By.CLASS_NAME, "shopping_cart_badge")))
+    cart_badge_text = cart_badge.text
+    assert cart_badge.is_displayed()
+    assert cart_badge_text == str(len(product_list))
+        
+  

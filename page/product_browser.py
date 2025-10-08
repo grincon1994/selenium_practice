@@ -1,7 +1,7 @@
 from page.login import login_to_website
 from selenium.webdriver.common.by import By
-from selenium import webdriver
-from selenium.webdriver.chrome.options import Options
+# from selenium import webdriver
+# from selenium.webdriver.chrome.options import Options
 
 
 def browse_and_add_products(driver):
