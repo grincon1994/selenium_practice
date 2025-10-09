@@ -1,1 +1,9 @@
-{}
+{
+  "tests/test_checkout_flow.py::test_finish_checkout": true,
+  "tests/test_checkout_flow.py::test_checkout": true,
+  "tests/test_checkout_flow.py::test_fill_information": true,
+  "tests/test_checkout_flow.py::test_fill_information[John-Doe-12345]": true,
+  "tests/test_checkout_flow.py::test_fill_information[Jane-Smith-90210]": true,
+  "tests/test_checkout_flow.py::test_fill_and_finish_checkout[John-Doe-12345]": true,
+  "tests/test_checkout_flow.py::test_fill_and_finish_checkout[Jane-Smith-90210]": true
+}

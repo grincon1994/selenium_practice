@@ -17,23 +17,23 @@ Product Browsing & Cart (done)
 
 
 
-Checkout Flow
+Checkout Flow (in progress)
 
-    Open the cart and proceed to checkout.
+    Open the cart and proceed to checkout. (done)   
 
-    Fill in customer information (name, address, etc.).
+    Fill in customer information (name, address, etc.). (done)
 
-    Validate that required fields cant be skipped.
+    Validate that required fields cant be skipped. (done)
 
 
 
-Order Completion
+Order Completion (done)
 
-    Submit the order.
+    Submit the order. (done)
 
-    Verify that a confirmation page appears.
+    Verify that a confirmation page appears. (done)
 
-    Capture and log the order confirmation number.
+    Capture and log the order confirmation number. (done)
 
 
 
@@ -41,9 +41,9 @@ Negative Tests
 
     Try to checkout with an empty cart.
 
-    Try to skip required fields.
+    Try to skip required fields. (done)
 
-    Validate error messages.
+    Validate error messages. (done)
 
 
 
